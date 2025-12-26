@@ -137,15 +137,43 @@ export default function Home() {
             Get In Touch
           </h3>
 {/* Social Links */}
-          
-          <form className="space-y-4">
-            <input className="w-full p-3 rounded-lg border dark:bg-gray-700" placeholder="Name" />
-            <input className="w-full p-3 rounded-lg border dark:bg-gray-700" placeholder="Email" />
-            <textarea className="w-full p-3 rounded-lg border dark:bg-gray-700" rows={4} placeholder="Message" />
-            <button className="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-lg">
-              Send Message
-            </button>
-          </form>
+         <form
+  action="https://formspree.io/f/xaqwryaq"
+  method="POST"
+  className="space-y-4"
+>
+  <input
+    type="text"
+    name="name"
+    placeholder="Name"
+    required
+    className="w-full p-3 rounded-lg border dark:bg-gray-700"
+  />
+
+  <input
+    type="email"
+    name="email"
+    placeholder="Email"
+    required
+    className="w-full p-3 rounded-lg border dark:bg-gray-700"
+  />
+
+  <textarea
+    name="message"
+    placeholder="Message"
+    rows={4}
+    required
+    className="w-full p-3 rounded-lg border dark:bg-gray-700"
+  />
+
+  <button
+    type="submit"
+    className="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-lg"
+  >
+    Send Message
+  </button>
+</form>
+
 
           
         </div>
